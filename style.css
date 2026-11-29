@@ -68,6 +68,7 @@ h1 { font-size: clamp(1.95rem, 2.6vw, 2.42rem); font-weight: 600; letter-spacing
 h2 { margin-bottom: .65rem; font-size: 1.56rem; font-weight: 600; letter-spacing: -.02em; }
 .about p + p { margin-top: .6rem; }
 .research-interests { margin-top: .75rem; font-size: .98rem; }
+.research-interest-list { margin-top: .2rem; padding-inline-start: 1.25rem; }
 .timeline { display: grid; gap: .3rem; padding: 0; list-style: none; }
 .timeline li { display: grid; grid-template-columns: 5.25rem minmax(0, 1fr); gap: .7rem; }
 .timeline time { color: var(--muted); font-size: .9rem; line-height: 1.85; font-variant-numeric: tabular-nums; }
