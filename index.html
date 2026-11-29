@@ -4,86 +4,73 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Yejun Jung, undergraduate researcher at Pusan National University. Research on efficient vision architectures, state-space models, and diffusion.">
-  <meta name="theme-color" content="#f8f6ef">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fff">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1b2028">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Yejun Jung">
   <meta property="og:description" content="Undergraduate researcher in efficient computer vision and generative modeling at Pusan National University.">
   <meta property="og:url" content="https://yejun2.github.io/">
   <title>Yejun Jung</title>
   <link rel="canonical" href="https://yejun2.github.io/">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="masthead">
-    <div class="shell masthead-inner">
-      <a class="wordmark" href="#top">Yejun Jung</a>
-      <nav aria-label="Page sections">
-        <a href="#research">Research</a>
-        <a href="#updates">Updates</a>
-      </nav>
-    </div>
-  </header>
+  <div class="page" id="top">
+    <header class="profile" aria-labelledby="name">
+      <h1 id="name">Yejun Jung</h1>
+      <p class="local-name" lang="ko">정예준</p>
+      <p class="affiliation">Undergraduate researcher<br>Pusan National University</p>
+      <ul class="contact-links" aria-label="Contact and profiles">
+        <li><a href="mailto:yejun2@pusan.ac.kr">yejun2@pusan.ac.kr</a></li>
+        <li><a href="https://github.com/yejun2">GitHub</a></li>
+      </ul>
+    </header>
 
-  <main id="main">
-    <section class="hero" id="top" aria-labelledby="name">
-      <div class="shell hero-grid">
-        <div>
-          <p class="local-name" lang="ko">정예준</p>
-          <h1 id="name">Yejun <em>Jung</em></h1>
-          <p class="affiliation">Undergraduate researcher<br>Pusan National University</p>
-        </div>
-        <div class="intro">
-          <p class="research-focus">I study efficient vision architectures and generative models.</p>
-          <p>I work with <a href="https://pnu-viplab.github.io/team/">Prof. Jinsun Park</a> at <a href="https://pnu-viplab.github.io/">VIPLab</a>. My research focuses on state-space models for vision and efficient diffusion backbones.</p>
-          <ul class="contact-links" aria-label="Contact and profiles">
-            <li><a href="mailto:yejun2@pusan.ac.kr">Email</a></li>
-            <li><a href="https://github.com/yejun2">GitHub</a></li>
-          </ul>
-        </div>
-      </div>
-    </section>
+    <main id="main">
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About</h2>
+        <p>I am an undergraduate researcher at Pusan National University, working with <a href="https://pnu-viplab.github.io/team/">Prof. Jinsun Park</a> at the <a href="https://pnu-viplab.github.io/">Visual Intelligence and Perception Lab (VIPLab)</a>.</p>
+        <p>My research focuses on efficient vision architectures and generative models, particularly state-space models for vision and diffusion backbones.</p>
+      </section>
 
-    <section class="shell section" id="research" aria-labelledby="research-title">
-      <h2 id="research-title">Selected research</h2>
-      <article class="featured" aria-labelledby="moh-title">
-        <div class="featured-text">
-          <p class="venue">NeurIPS 2026 · Poster</p>
-          <h3 id="moh-title">Mixture-of-Hierarchical Experts: <span>Optimized Mamba Architecture for Vision Diffusion</span></h3>
-          <p class="authors"><strong>Yejun Jung</strong>, Dongyun Kim, Jinsun Park</p>
-          <p class="summary">A hierarchical Mamba backbone that adapts feature scales, compression, and scanning depth to the denoising timestep.</p>
-          <ul class="publication-links" aria-label="Mixture-of-Hierarchical Experts resources">
-            <li><a href="https://yejun2.github.io/Mixture-of-Hierarchical-Experts/">Project page</a></li>
-            <li><a href="https://yejun2.github.io/Mixture-of-Hierarchical-Experts/assets/moh-paper.pdf">Paper</a></li>
-            <li><a href="https://yejun2.github.io/Mixture-of-Hierarchical-Experts/assets/moh-neurips-2026-poster.pdf">Poster</a></li>
-            <li><a href="https://github.com/yejun2/Mixture-of-Hierarchical-Experts">Code</a></li>
-          </ul>
-        </div>
-        <figure class="featured-visual">
-          <img src="assets/moh-architecture.svg" width="396" height="227" alt="MoH architecture showing how stage, compression, and depth routers coordinate a hierarchical Mamba encoder and prediction head.">
-        </figure>
-      </article>
+      <section class="section" id="updates" aria-labelledby="updates-title">
+        <h2 id="updates-title">News</h2>
+        <ul class="timeline">
+          <li><time datetime="2026-11">Nov 2026</time><p>Launched the <a href="https://yejun2.github.io/Mixture-of-Hierarchical-Experts/">MoH project page</a> with routing figures, the paper, and the poster.</p></li>
+          <li><time datetime="2026-10">Oct 2026</time><p><a href="#cc3dvg-title">CC-3DVG</a> was accepted to WACV 2027.</p></li>
+          <li><time datetime="2026-09">Sep 2026</time><p><a href="#moh-title">Mixture-of-Hierarchical Experts</a> was accepted to NeurIPS 2026 as a poster.</p></li>
+        </ul>
+      </section>
 
-      <article class="publication" aria-labelledby="cc3dvg-title">
-        <p class="venue">WACV 2027 · Accepted</p>
-        <div>
+      <section class="section" id="research" aria-labelledby="research-title">
+        <h2 id="research-title">Publications</h2>
+        <article class="publication publication-with-figure" aria-labelledby="moh-title">
+          <div>
+            <h3 id="moh-title">Mixture-of-Hierarchical Experts: Optimized Mamba Architecture for Vision Diffusion</h3>
+            <p class="authors"><strong>Yejun Jung</strong>, Dongyun Kim, Jinsun Park</p>
+            <p class="venue">NeurIPS 2026 · Poster</p>
+            <ul class="publication-links" aria-label="Mixture-of-Hierarchical Experts resources">
+              <li><a href="https://yejun2.github.io/Mixture-of-Hierarchical-Experts/assets/moh-paper.pdf">Paper</a></li>
+              <li><a href="https://yejun2.github.io/Mixture-of-Hierarchical-Experts/">Project page</a></li>
+              <li><a href="https://yejun2.github.io/Mixture-of-Hierarchical-Experts/assets/moh-neurips-2026-poster.pdf">Poster</a></li>
+              <li><a href="https://github.com/yejun2/Mixture-of-Hierarchical-Experts">Code</a></li>
+            </ul>
+          </div>
+          <figure class="publication-figure">
+            <img src="assets/moh-architecture.svg" width="396" height="227" alt="MoH architecture showing stage, compression, and depth routing in the hierarchical Mamba backbone.">
+          </figure>
+        </article>
+        <article class="publication" aria-labelledby="cc3dvg-title">
           <h3 id="cc3dvg-title">CC-3DVG: Prediction Consensus Reasoning for 3D Visual Grounding</h3>
           <p class="authors">Minjung Gong, <strong>Yejun Jung</strong>, Dongyun Kim, Jinsun Park</p>
+          <p class="venue">WACV 2027 · Accepted</p>
           <ul class="publication-links" aria-label="CC-3DVG resources">
             <li><a href="https://wacv.thecvf.com/Conferences/2027/AcceptedPapers">Conference listing</a></li>
           </ul>
-        </div>
-      </article>
-    </section>
-
-    <section class="shell section updates" id="updates" aria-labelledby="updates-title">
-      <h2 id="updates-title">Updates</h2>
-      <ul class="timeline">
-        <li><time datetime="2026-11">Nov 2026</time><p>Published the <a href="https://yejun2.github.io/Mixture-of-Hierarchical-Experts/">MoH project page</a> with interactive routing figures and the NeurIPS poster.</p></li>
-        <li><time datetime="2026-10">Oct 2026</time><p><a href="#cc3dvg-title">CC-3DVG</a> accepted to WACV 2027.</p></li>
-        <li><time datetime="2026-09">Sep 2026</time><p><a href="#moh-title">Mixture-of-Hierarchical Experts</a> accepted to NeurIPS 2026.</p></li>
-      </ul>
-    </section>
-  </main>
+        </article>
+      </section>
+    </main>
+  </div>
 </body>
 </html>
