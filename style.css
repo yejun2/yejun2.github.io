@@ -63,6 +63,7 @@ h1 { font-size: clamp(1.95rem, 2.6vw, 2.42rem); font-weight: 600; letter-spacing
 
 .section + .section { margin-top: 1.9rem; }
 h2 { margin-bottom: .65rem; font-size: 1.56rem; font-weight: 600; letter-spacing: -.02em; }
+.about p + p { margin-top: .6rem; }
 .research-interests { margin-top: .75rem; font-size: .98rem; }
 .timeline { display: grid; gap: .3rem; padding: 0; list-style: none; }
 .timeline li { display: grid; grid-template-columns: 5.25rem minmax(0, 1fr); gap: .7rem; }
@@ -81,8 +82,7 @@ h2 { margin-bottom: .65rem; font-size: 1.56rem; font-weight: 600; letter-spacing
 .venue { margin-top: .18rem; font-size: .91rem; font-style: italic; }
 .publication-links { display: flex; flex-wrap: wrap; gap: .1rem .85rem; margin-top: .27rem; font-size: .91rem; }
 .publication-figure { padding: .25rem; border: 1px solid var(--line); border-radius: .3rem; background: #fff; }
-.author-notes, .entry-period, .publication-status { margin-top: .35rem; color: var(--muted); font-size: .89rem; }
-.experience-entry + .experience-entry { margin-top: .85rem; }
+.author-notes, .publication-status { margin-top: .35rem; color: var(--muted); font-size: .89rem; }
 
 @media (max-width: 60rem) {
   .page { width: min(46rem, calc(100% - 3rem)); display: block; padding-block: 2rem 2.8rem; }
