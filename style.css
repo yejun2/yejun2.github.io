@@ -59,7 +59,7 @@ h1 { font-size: clamp(1.95rem, 2.6vw, 2.42rem); font-weight: 600; letter-spacing
 .local-name { margin-top: .27rem; color: var(--muted); font-size: 1rem; }
 .affiliation { margin-top: .8rem; font-size: .95rem; }
 .contact-links, .publication-links { padding: 0; list-style: none; }
-.contact-links { display: flex; gap: .2rem; margin-top: .78rem; }
+.contact-links { display: flex; gap: .2rem; margin-top: .78rem; margin-inline: -.4rem .4rem; }
 .contact-links li { flex: 0 1 2.2rem; min-inline-size: 0; }
 .contact-links a { display: grid; place-items: center; inline-size: 100%; block-size: 2.2rem; border-radius: .35rem; }
 .contact-links a:hover { background: var(--line); }
@@ -92,7 +92,7 @@ h2 { margin-bottom: .65rem; font-size: 1.56rem; font-weight: 600; letter-spacing
 @media (max-width: 60rem) {
   .page { width: min(46rem, calc(100% - 3rem)); display: block; padding-block: 2rem 2.8rem; }
   .profile { position: static; margin-bottom: 1.45rem; padding-bottom: 1.3rem; border-bottom: 1px solid var(--line); text-align: center; }
-  .contact-links { justify-content: center; }
+  .contact-links { justify-content: center; margin-inline: 0; }
 }
 
 @media (max-width: 34rem) {
