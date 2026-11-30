@@ -59,8 +59,9 @@ h1 { font-size: clamp(1.95rem, 2.6vw, 2.42rem); font-weight: 600; letter-spacing
 .local-name { margin-top: .27rem; color: var(--muted); font-size: 1rem; }
 .affiliation { margin-top: .8rem; font-size: .95rem; }
 .contact-links, .publication-links { padding: 0; list-style: none; }
-.contact-links { display: flex; flex-wrap: wrap; gap: .3rem; margin-top: .78rem; }
-.contact-links a { display: grid; place-items: center; inline-size: 2.2rem; block-size: 2.2rem; border-radius: .35rem; }
+.contact-links { display: flex; gap: .2rem; margin-top: .78rem; }
+.contact-links li { flex: 0 1 2.2rem; min-inline-size: 0; }
+.contact-links a { display: grid; place-items: center; inline-size: 100%; block-size: 2.2rem; border-radius: .35rem; }
 .contact-links a:hover { background: var(--line); }
 .contact-links svg { inline-size: 1.2rem; block-size: 1.2rem; }
 
