@@ -89,10 +89,18 @@ h2 { margin-bottom: .65rem; font-size: 1.56rem; font-weight: 600; letter-spacing
 .authors strong { color: var(--text); }
 .venue { margin-top: .18rem; font-size: .91rem; font-style: italic; }
 .publication-links { display: flex; flex-wrap: wrap; gap: .1rem .85rem; margin-top: .27rem; font-size: .91rem; }
-.publication-figure { padding: .25rem; border: 1px solid var(--line); border-radius: .3rem; background: #fff; }
+.publication-figure {
+  align-self: center;
+  width: 15.875rem;
+  max-width: 100%;
+  padding: .25rem;
+  border: 1px solid var(--line);
+  border-radius: .3rem;
+  background: #fff;
+}
 .publication-figure img {
-  width: auto;
-  height: clamp(6.25rem, 16vw, 7.625rem);
+  width: 100%;
+  aspect-ratio: 2 / 1;
   object-fit: contain;
 }
 .author-notes, .publication-status { margin-top: .35rem; color: var(--muted); font-size: .89rem; }
@@ -105,8 +113,7 @@ h2 { margin-bottom: .65rem; font-size: 1.56rem; font-weight: 600; letter-spacing
 
 @media (max-width: 40rem) {
   .publication-with-figure { grid-template-columns: minmax(0, 1fr); gap: .7rem; }
-  .publication-figure { justify-self: start; max-width: 100%; }
-  .publication-figure img { height: min(32vw, 7.625rem); }
+  .publication-figure { justify-self: start; }
 }
 
 @media (max-width: 34rem) {
